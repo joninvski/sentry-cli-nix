@@ -8,11 +8,11 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "sentry";
-  version = "0.47.0";
+  version = "4.6.0";
 
   src = fetchurl {
     url = "https://registry.npmjs.org/sentry/-/sentry-${version}.tgz";
-    hash = "sha256-jyqt+h8EYJKF9XbOq3e11XQ9XSFugvnjor9bIddNkoo=";
+    hash = "sha256-HVc8acajFODGoGcfKsNOQiY7wA5PpMnL/sBb9FPfl4k=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
